@@ -1,7 +1,3 @@
-# Spark Catalyst Study
-
-
-
 This project started as a research to find alternative ways of passing computation logic from Spark to external, 
 independent systems (like Apache Flink).
 
