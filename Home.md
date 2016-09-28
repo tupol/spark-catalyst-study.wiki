@@ -9,6 +9,6 @@ The main idea is to be able to pass complicated input transformation and if poss
 done by the machine learning models in Spark, as code, binary or serialised plans (ASTs).
 
 
-[Catalyst as a Way to Transport Logic from Apache Spark to External Systems](Catalyst-as-a-Way-to-Transport-Logic-from-Apache-Spark-to-External-Systems)
+[Catalyst as a Way to Transport Logic from Apache Spark to External Systems](https://github.com/tupol/spark-catalyst-study/blob/master/docs/catalyst-transport.md)
 
 [Spark Catalyst Description and Usage](Spark-Catalyst-Description-and-Usage)
