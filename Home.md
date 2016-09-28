@@ -11,4 +11,4 @@ done by the machine learning models in Spark, as code, binary or serialised plan
 
 [Catalyst as a Way to Transport Logic from Apache Spark to External Systems](Catalyst-as-a-Way-to-Transport-Logic-from-Apache-Spark-to-External-Systems)
 
-[Spark Catalyst Description and Usage](catalyst-study.md)
+[Spark Catalyst Description and Usage](Spark-Catalyst-Description-and-Usage)
