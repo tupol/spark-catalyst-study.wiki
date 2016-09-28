@@ -1,7 +1,3 @@
-# Catalyst as a Way to Transport Logic from Apache Spark to External Systems
-
-
-
 ## Rationale
 
 One of the challenges that developers face today in the world of big data machine learning applications is passing the algorithm description around so that it can be ran on independent platforms.
