@@ -1,7 +1,14 @@
-This project started as a research to find alternative ways of passing computation logic from Spark to external, independent systems (like Apache Flink).
+# Spark Catalyst Study
 
-The main idea is to be able to pass complicated input transformation and if possible the prediction transformations done by the machine learning models in Spark, as code, binary or serialised plans (ASTs).
 
-Catalyst as a Way to Transport Logic from Apache Spark to External Systems
 
-Spark Catalyst Description and Usage
+This project started as a research to find alternative ways of passing computation logic from Spark to external, 
+independent systems (like Apache Flink).
+
+The main idea is to be able to pass complicated input transformation and if possible the prediction transformations
+done by the machine learning models in Spark, as code, binary or serialised plans (ASTs).
+
+
+[Catalyst as a Way to Transport Logic from Apache Spark to External Systems](catalyst-transport.md)
+
+[Spark Catalyst Description and Usage](catalyst-study.md)
