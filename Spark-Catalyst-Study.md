@@ -48,19 +48,19 @@ Some slides from an initial presentation are available [here](https://github.com
 
 ***TBD***
 
-![Expressions](https://github.com/tupol/spark-catalyst-study/tree/master/docs/images/expressions.png "Catalyst Expressions")
+!["Catalyst Expressions"](https://github.com/tupol/spark-catalyst-study/tree/master/docs/images/expressions.png)
 
 ### Rules
 
 ***TBD***
 
-![Rules](https://github.com/tupol/spark-catalyst-study/tree/master/docs/images/rules.png "Catalyst Rules")
+!["Catalyst Rules"](https://github.com/tupol/spark-catalyst-study/tree/master/docs/images/rules.png)
 
 ### Plans
 
 ***TBD***
 
-![Plans](https://github.com/tupol/spark-catalyst-study/tree/master/docs/images/plans.png "Catalyst Plans")
+!["Catalyst Plans"](https://github.com/tupol/spark-catalyst-study/tree/master/docs/images/plans.png)
 
 ## Catalyst Workflow
 
