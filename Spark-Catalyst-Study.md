@@ -48,7 +48,7 @@ Some slides from an initial presentation are available [here](https://github.com
 
 ***TBD***
 
-!["Catalyst Expressions"](https://github.com/tupol/spark-catalyst-study/tree/master/docs/images/expressions.png)
+![Catalyst Expressions](https://github.com/tupol/spark-catalyst-study/tree/master/docs/images/expressions.png)
 
 ### Rules
 
